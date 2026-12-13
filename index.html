@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My AR thingie</title>
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
   <style>
     body { margin: 0; }
     model-viewer { width: 100vw; height: 100vh; }
@@ -14,6 +14,7 @@
   <model-viewer
     src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
     ar
+    ar-modes="webxr"
     camera-controls>
   </model-viewer>
 </body>
