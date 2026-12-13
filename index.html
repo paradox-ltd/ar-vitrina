@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>My AR thingie</title>
-  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
   <style>
     body { margin: 0; }
     model-viewer { width: 100vw; height: 100vh; }
@@ -12,9 +12,9 @@
 </head>
 <body>
   <model-viewer
+    <a href="intent://arvr.google.com/scene-viewer/1.0?file=https://modelviewer.dev/shared-assets/models/Astronaut.glb&mode=ar_preferred#Intent;scheme=https;package=com.google.ar.core;action=android.intent.action.VIEW;S.browser_fallback_url=https://developers.google.com/ar;end;">Open in AR</a>
     src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
     ar
-    ar-modes="webxr"
     camera-controls>
   </model-viewer>
 </body>
