@@ -20,5 +20,10 @@
     shadow-intensity="1"
     alt="My 3D model">
   </model-viewer>
+<script>
+  const mv = document.querySelector('model-viewer');
+  mv.addEventListener('load', () => alert('model loaded. AR supported: ' + mv.canActivateAR));
+  mv.addEventListener('error', e => alert('model error: ' + JSON.stringify(e.detail)));
+</script>
 </body>
 </html>
